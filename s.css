@@ -1,6 +1,15 @@
 
 :root{--bg:#0b0e14;--pn:#141922;--pn2:#1b212c;--tx:#e8ecf3;--mu:#8a94a6;--ac:#4db8ff;
 --ac2:#7c5cff;--gd:#3ddc84;--rd:#ff6b6b;--yl:#ffc857;--bd:#232a36}
+/* 개인정보처리방침 — .wrap 은 좌우 배너용 그리드라 그대로 쓰면 본문이 한 칸에 끼인다.
+   이 페이지는 배너가 없으므로 전체 폭을 쓰고 읽기 좋은 너비로 묶는다(2026-12-05). */
+.privacy{grid-column:1/-1;max-width:760px;margin:0 auto;padding:8px 4px 40px;line-height:1.75}
+.privacy h1{font-size:1.9rem;margin:0 0 18px}
+.privacy h2{font-size:1.12rem;margin:30px 0 8px;color:var(--ac)}
+.privacy p{margin:0 0 12px;color:var(--tx)}
+.privacy .lead{color:var(--mu);font-size:1.02rem;margin-bottom:26px}
+.privacy a{color:var(--ac)}
+.privacy .dis{margin-top:34px;color:var(--mu);font-size:.9rem}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);
 font:15px/1.65 "Pretendard","Malgun Gothic",system-ui,-apple-system,sans-serif;

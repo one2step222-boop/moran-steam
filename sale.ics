@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//steam.overtake.ai.kr//sale//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:스팀 세일 일정
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:winter_2026-end@steam.overtake.ai.kr
+DTSTAMP:20261223T000000Z
+DTSTART:20270104T180000Z
+SUMMARY:스팀 겨울 세일 끝
+DESCRIPTION:1월 5일 새벽 3시에 끝납니다. 지금 값은 https://s
+ team.overtake.ai.kr/ 에서 볼 수 있습니다.
+URL:https://steam.overtake.ai.kr/sale.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:스팀 겨울 세일이 내일 새벽 3시에 끝납니다
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spring_2027-start@steam.overtake.ai.kr
+DTSTAMP:20261223T000000Z
+DTSTART:20270318T170000Z
+SUMMARY:스팀 봄 세일 시작
+DESCRIPTION:3월 19일 새벽 2시에 시작합니다. 지금 값은 https
+ ://steam.overtake.ai.kr/ 에서 볼 수 있습니다.
+URL:https://steam.overtake.ai.kr/sale.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spring_2027-end@steam.overtake.ai.kr
+DTSTAMP:20261223T000000Z
+DTSTART:20270325T170000Z
+SUMMARY:스팀 봄 세일 끝
+DESCRIPTION:3월 26일 새벽 2시에 끝납니다. 지금 값은 https://
+ steam.overtake.ai.kr/ 에서 볼 수 있습니다.
+URL:https://steam.overtake.ai.kr/sale.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:스팀 봄 세일이 내일 새벽 2시에 끝납니다
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:summer_2027-start@steam.overtake.ai.kr
+DTSTAMP:20261223T000000Z
+DTSTART:20270624T170000Z
+SUMMARY:스팀 여름 세일 시작
+DESCRIPTION:6월 25일 새벽 2시에 시작합니다. 지금 값은 https
+ ://steam.overtake.ai.kr/ 에서 볼 수 있습니다.
+URL:https://steam.overtake.ai.kr/sale.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer_2027-end@steam.overtake.ai.kr
+DTSTAMP:20261223T000000Z
+DTSTART:20270708T170000Z
+SUMMARY:스팀 여름 세일 끝
+DESCRIPTION:7월 9일 새벽 2시에 끝납니다. 지금 값은 https://s
+ team.overtake.ai.kr/ 에서 볼 수 있습니다.
+URL:https://steam.overtake.ai.kr/sale.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:스팀 여름 세일이 내일 새벽 2시에 끝납니다
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

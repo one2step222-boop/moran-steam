@@ -14,7 +14,7 @@ function make(o){const li=el('li','fv-r'),pic=el('a','fv-a'),img=el('img'),x=el(
  rm.type='button';rm.setAttribute('aria-label',n+' 빼기');rm.onclick=()=>flip(o.a,n);g.append(w,rm);li.append(pic,x,g);return{li,pic,img,nm,pr,ln,w,rm,in:w.querySelector('input')}}
 function show(r,o){const x=X.get(o.a),n=o.n||x&&x.n||'게임 '+o.a;r.nm.textContent=n;fill(r.in,o);
  if(x===undefined){r.ln.replaceChildren(el('p','','값을 불러오고 있습니다'));return}
- r.pr.replaceChildren(x&&x.k>1?cost(x):el('b','',cost(x)));if(x&&x.off)r.pr.append(el('i','',`-${x.off}%`),el('s','',won(x.base)));r.pr.hidden=!x||x.k===9;
+ r.pr.replaceChildren(x&&x.k>1?cost(x):el('b','',cost(x)));if(x&&x.off)r.pr.append(el('i','',`-${x.off}%`),el('s','',won(x.base)));r.pr.className='hpr c-'+(x&&x.c||'n');r.pr.hidden=!x||x.k===9;
  if(x&&x.img&&!r.img.src)r.img.src=x.img;r.w.hidden=!!x&&x.k>0;
  if(x&&x.k===9){r.nm.href='https://store.steampowered.com/app/'+o.a+'/';r.pic.removeAttribute('href')}
  r.ln.replaceChildren(...lines(o,x).map(([c,t])=>el('p',c,t)))}
@@ -56,7 +56,7 @@ async function ask(s){const G=parse(s),V=await Promise.all(G.slice(0,1000).map((
   sug.hidden=true;if(!put(Y.concat(A))){sug.hidden=false;return}bye();scrollTo(0,0);
   say((Y.length?`${Y.length}개를 더했습니다`:c?`목표 가격 ${c}개를 옮겼습니다`:'더한 게임이 없습니다')+(Z.length>Y.length?`. 200개까지 담을 수 있어 ${Z.length-Y.length}개는 넣지 못했습니다`:''))};
  imp.scrollIntoView({block:'nearest'})}
-const hash=()=>{if(/^#g=/.test(location.hash))ask(location.hash)};addEventListener('hashchange',hash);
+const hash=()=>{if(/^#g=/.test(location.hash))ask(location.hash);else if(location.hash==='#save')$('save').open=true};addEventListener('hashchange',hash);
 $('fv-paste').addEventListener('submit',e=>{e.preventDefault();const i=e.target.querySelector('input');if(i.value.trim())ask(i.value);else i.focus()});
 
 /* ── 달력 파일. 끝나는 시각이 같은 게임은 한 일정으로 묶고, 끝나기 전 마지막 밤 9시에 알린다 ── */
